@@ -1,0 +1,135 @@
+filters:
+  and:
+    - file.ext == "md"
+    - '!file.inFolder("Templates")'
+    - '!file.inFolder("Archive")'
+    - '!file.inFolder("copilot")'
+formulas:
+  age: file.mtime.relative()
+properties:
+  note.type:
+    displayName: 종류
+  note.up:
+    displayName: 상위
+  note.status:
+    displayName: 상태
+  note.created:
+    displayName: 작성일
+  note.week:
+    displayName: 주차
+  note.citekey:
+    displayName: Citekey
+  note.difficulty:
+    displayName: 난이도
+  note.solved:
+    displayName: 해결
+  file.mtime:
+    displayName: 수정일
+views:
+  - type: cards
+    name: 하위 주제
+    filters:
+      and:
+        - type == "map"
+        - file.hasLink(this.file)
+    order:
+      - file.name
+      - desc
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 하위 노트
+    filters:
+      and:
+        - type != "map"
+        - file.hasLink(this.file)
+    order:
+      - file.name
+      - type
+      - status
+      - created
+      - formula.age
+    sort:
+      - property: created
+        direction: DESC
+  - type: table
+    name: 전체 노트
+    filters:
+      and:
+        - type != "map"
+    order:
+      - file.name
+      - type
+      - up
+      - status
+      - created
+    sort:
+      - property: created
+        direction: DESC
+  - type: table
+    name: 미분류
+    filters:
+      or:
+        - '!file.hasProperty("up")'
+        - up.isEmpty()
+        - up.contains(link("Inbox"))
+        - file.inFolder("Inbox")
+    order:
+      - file.name
+      - type
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: 논문
+    filters:
+      and:
+        - type == "source"
+    order:
+      - file.name
+      - citekey
+      - status
+      - created
+    sort:
+      - property: created
+        direction: DESC
+  - type: table
+    name: 코딩테스트
+    filters:
+      and:
+        - type == "problem"
+    order:
+      - file.name
+      - platform
+      - difficulty
+      - solved
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 최근 수정
+    filters:
+      and:
+        - type != "map"
+    order:
+      - file.name
+      - up
+      - formula.age
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 15
+  - type: cards
+    name: 주제 지도
+    filters:
+      and:
+        - type == "map"
+    order:
+      - file.name
+      - up
+      - desc
+    sort:
+      - property: file.name
+        direction: ASC

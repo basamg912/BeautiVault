@@ -1,0 +1,74 @@
+/* ==========================================================================
+   Header Styling Snippet for Obsidian
+   .obsidian/snippets/header-styles.css 로 저장 후 설정 > 모양 > CSS 스니펫에서 활성화
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   0. 조절용 변수
+   테마(다크/라이트) 전환에 자동 대응하려면 하드코딩된 rgba 대신
+   Obsidian 내장 변수를 쓰는 게 안전합니다.
+   -------------------------------------------------------------------------- */
+.markdown-source-view,
+.markdown-preview-view {
+    --h-accent: var(--interactive-accent);
+    --h-line: var(--background-modifier-border); /* 테마에 맞춰 자동 조정 */
+    --h-line-strong: var(--background-modifier-border-hover);
+}
+
+/* --------------------------------------------------------------------------
+   1. 레벨별 하단 구분선
+   편집 모드(HyperMD/Live Preview)와 읽기 모드(preview)를 함께 지정
+   -------------------------------------------------------------------------- */
+
+/* H1: 두꺼운 강조선 + 인라인 제목 포함 */
+.HyperMD-header-1,
+.markdown-preview-view h1,
+.inline-title {
+    border-bottom: 3px solid var(--h-accent);
+    padding-bottom: 6px;
+    margin-bottom: 1rem;
+}
+
+/* H2: 중간 두께 실선 */
+.HyperMD-header-2,
+.markdown-preview-view h2 {
+    border-bottom: 2px solid var(--h-line-strong);
+    padding-bottom: 4px;
+}
+
+/* H3: 점선으로 가볍게 구분 */
+.HyperMD-header-3,
+.markdown-preview-view h3 {
+    border-bottom: 1px dashed var(--h-line);
+    padding-bottom: 3px;
+}
+
+/* H4: 더 옅은 점선 */
+.HyperMD-header-4,
+.markdown-preview-view h4 {
+    border-bottom: 1px dotted var(--h-line);
+    padding-bottom: 2px;
+}
+
+/* H5, H6: 구분선 없이 색·크기로만 위계 표현 */
+.HyperMD-header-5,
+.markdown-preview-view h5,
+.HyperMD-header-6,
+.markdown-preview-view h6 {
+    border-bottom: none;
+}
+
+/* --------------------------------------------------------------------------
+   2. (선택) 레벨별 색·간격 미세 조정
+   구분선만으로 부족할 때 텍스트 색과 상단 여백으로 위계를 더 확실히
+   -------------------------------------------------------------------------- */
+.markdown-preview-view h1 { margin-top: 1.4em; }
+.markdown-preview-view h2 { margin-top: 1.2em; }
+.markdown-preview-view h3 { margin-top: 1.0em; }
+
+.HyperMD-header-5,
+.markdown-preview-view h5,
+.HyperMD-header-6,
+.markdown-preview-view h6 {
+    color: var(--text-muted);
+}

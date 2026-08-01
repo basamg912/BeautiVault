@@ -1,0 +1,94 @@
+body {
+  --code-size: 0.82em;                 /* 코드 글자 크기 */
+  --code-white-space: pre;             /* pre-wrap 이면 줄바꿈 */
+  --code-radius: 8px;
+  --bold-modifier: 400;
+  /* var(--font-monospace) 를 넣으면 순환 참조로 무효화됨 */
+  --font-monospace-theme: "D2Coding", "JetBrains Mono",
+                          ui-monospace, Menlo, monospace;
+
+  /* 신택스 색상 (원하는 것만 주석 해제) */
+  /* --code-comment:  var(--text-faint); */
+  /* --code-keyword:  var(--color-orange); */
+  /* --code-string:   var(--color-cyan); */
+  /* --code-function: var(--color-blue); */
+}
+
+/* ── 2. 코드 블록 (읽기 모드) ─────────────────── */
+.markdown-rendered pre {
+  padding: 0.9em 1em;
+  border-radius: var(--code-radius);
+  border: 1px solid var(--background-modifier-border);
+  line-height: 1.45;
+  tab-size: 4;
+  max-height: 30em;                    /* 스크롤은 pre 한 곳에서만 */
+  overflow: auto;
+}
+.markdown-rendered pre > code {
+  overflow: visible;                   /* 중첩 스크롤 방지 */
+}
+
+/* 스크롤바 얇게 */
+.markdown-rendered pre::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.markdown-rendered pre::-webkit-scrollbar-thumb {
+  background: var(--background-modifier-border-hover);
+  border-radius: 3px;
+}
+.markdown-rendered pre::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* ── 3. 인라인 코드 ───────────────────────────── */
+.markdown-rendered :not(pre) > code {
+  font-size: 0.85em;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  background-color: var(--code-background);
+  color: var(--text-accent);
+}
+
+/* ── 4. 편집 모드 코드 블록 ───────────────────── */
+.markdown-source-view.mod-cm6 .HyperMD-codeblock {
+  line-height: 1.45;
+  tab-size: 4;
+  border-left: 1px solid var(--background-modifier-border);
+  border-right: 1px solid var(--background-modifier-border);
+}
+.markdown-source-view.mod-cm6 .HyperMD-codeblock-begin {
+  padding-top: 0.6em;
+  border-top: 1px solid var(--background-modifier-border);
+  border-radius: var(--code-radius) var(--code-radius) 0 0;
+}
+.markdown-source-view.mod-cm6 .HyperMD-codeblock-end {
+  padding-bottom: 0.6em;
+  border-bottom: 1px solid var(--background-modifier-border);
+  border-radius: 0 0 var(--code-radius) var(--code-radius);
+}
+
+/* ── 5. 복사 버튼 ─────────────────────────────── */
+.markdown-rendered pre .copy-code-button {
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+.markdown-rendered pre:hover .copy-code-button,
+.markdown-rendered pre .copy-code-button:focus-visible {
+  opacity: 1;
+}
+
+/* ── 6. 줄 번호 ───────────────────────────────── */
+.markdown-source-view.mod-cm6 .cm-gutters {
+  background-color: transparent;
+  border: none;
+}
+.markdown-source-view.mod-cm6 .cm-lineNumbers .cm-gutterElement {
+  color: var(--text-faint);
+  padding-right: 12px;
+}
+.markdown-source-view.mod-cm6 .cm-lineNumbers .cm-active,
+.markdown-source-view.mod-cm6 .cm-lineNumbers .cm-activeLineGutter {
+  color: var(--text-accent);
+  font-weight: 500;
+}

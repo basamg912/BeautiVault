@@ -1,0 +1,30 @@
+{
+  "accentColor": "",
+  "cssTheme": "GitHub Theme",
+  "interfaceFontFamily": "Paperlogy,Pretendard",
+  "baseFontSize": 16,
+  "theme": "system",
+  "enabledCssSnippets": [
+    "Notebook Backgrounds",
+    "s - Colored Sidebar Items CyanVoxel",
+    "s - Embed Adjustments ITS",
+    "s - hide properties",
+    "s - Image Adjustments ITS",
+    "S - Minimal_Circle Cropping",
+    "s - MCL Multi Column",
+    "s - Callouts ITS",
+    "s - MCL Gallery Cards",
+    "s - MCL Wide Views",
+    "readablelinelength",
+    "dashboard",
+    "header_underline_centered",
+    "null",
+    "codeblock"
+  ],
+  "baseFontSizeAction": false,
+  "showRibbon": true,
+  "nativeMenus": true,
+  "textFontFamily": "MaruBuri,Pretendard",
+  "translucency": false,
+  "monospaceFontFamily": "D2Coding Nerd Font"
+}

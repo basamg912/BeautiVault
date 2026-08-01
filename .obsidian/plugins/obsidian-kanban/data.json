@@ -1,0 +1,33 @@
+{
+  "show-checkboxes": false,
+  "show-relative-date": true,
+  "link-date-to-daily-note": true,
+  "date-picker-week-start": 1,
+  "tag-sort": [],
+  "tag-colors": [
+    {
+      "tagKey": "#A",
+      "color": "rgba(255, 255, 255, 1)",
+      "backgroundColor": "rgba(245, 61, 61, 0.77)"
+    },
+    {
+      "tagKey": "#B",
+      "color": "rgba(255, 255, 255, 1)",
+      "backgroundColor": "rgba(245, 153, 77, 0.77)"
+    },
+    {
+      "tagKey": "#C",
+      "color": "rgba(117, 117, 117, 1)",
+      "backgroundColor": "rgba(254, 242, 88, 0.69)"
+    }
+  ],
+  "move-tags": true,
+  "inline-metadata-position": "body",
+  "date-display-format": "YYYY-MM-DD",
+  "move-dates": true,
+  "date-trigger": "@",
+  "time-trigger": "@@",
+  "date-format": "ddd, MMM Do, YYYY",
+  "show-archive-all": true,
+  "hide-card-count": false
+}

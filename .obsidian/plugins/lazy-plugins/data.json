@@ -1,0 +1,204 @@
+{
+  "dualConfigs": true,
+  "showConsoleLog": false,
+  "desktop": {
+    "shortDelaySeconds": 5,
+    "longDelaySeconds": 15,
+    "delayBetweenPlugins": 40,
+    "defaultStartupType": null,
+    "showDescriptions": true,
+    "enableDependencies": false,
+    "plugins": {
+      "obsidian-banners": {
+        "startupType": "disabled"
+      },
+      "calendar": {
+        "startupType": "short"
+      },
+      "dataview": {
+        "startupType": "instant"
+      },
+      "home-tab": {
+        "startupType": "instant"
+      },
+      "homepage": {
+        "startupType": "disabled"
+      },
+      "iconic": {
+        "startupType": "long"
+      },
+      "obsidian-image-toolkit": {
+        "startupType": "long"
+      },
+      "obsidian-kanban": {
+        "startupType": "instant"
+      },
+      "mermaid-tools": {
+        "startupType": "disabled"
+      },
+      "obsidian-reminder-plugin": {
+        "startupType": "instant"
+      },
+      "obsidian-smart-typography": {
+        "startupType": "long"
+      },
+      "obsidian-spaced-repetition": {
+        "startupType": "short"
+      },
+      "obsidian-style-settings": {
+        "startupType": "instant"
+      },
+      "obsidian-plugin-toc": {
+        "startupType": "disabled"
+      },
+      "tag-wrangler": {
+        "startupType": "long"
+      },
+      "obsidian-tasks-plugin": {
+        "startupType": "instant"
+      },
+      "templater-obsidian": {
+        "startupType": "long"
+      },
+      "waypoint": {
+        "startupType": "long"
+      },
+      "obsidian-emoji-toolbar": {
+        "startupType": "disabled"
+      },
+      "obsidian-full-calendar": {
+        "startupType": "instant"
+      },
+      "table-editor-obsidian": {
+        "startupType": "disabled"
+      },
+      "better-export-pdf": {
+        "startupType": "long"
+      },
+      "copy-as-html": {
+        "startupType": "long"
+      },
+      "highlightr-plugin": {
+        "startupType": "short"
+      },
+      "obsidian-excalidraw-plugin": {
+        "startupType": "instant"
+      },
+      "pdf-plus": {
+        "startupType": "disabled"
+      },
+      "omnisearch": {
+        "startupType": "instant"
+      },
+      "obsidian-spaced-repetition-recall": {
+        "startupType": "disabled"
+      },
+      "obsidian-view-mode-by-frontmatter": {
+        "startupType": "instant"
+      },
+      "quick-latex": {
+        "startupType": "instant"
+      }
+    }
+  },
+  "mobile": {
+    "shortDelaySeconds": 5,
+    "longDelaySeconds": 15,
+    "delayBetweenPlugins": 40,
+    "defaultStartupType": null,
+    "showDescriptions": true,
+    "enableDependencies": false,
+    "plugins": {
+      "obsidian-banners": {
+        "startupType": "disabled"
+      },
+      "calendar": {
+        "startupType": "short"
+      },
+      "dataview": {
+        "startupType": "instant"
+      },
+      "home-tab": {
+        "startupType": "instant"
+      },
+      "homepage": {
+        "startupType": "disabled"
+      },
+      "iconic": {
+        "startupType": "long"
+      },
+      "obsidian-image-toolkit": {
+        "startupType": "long"
+      },
+      "obsidian-kanban": {
+        "startupType": "instant"
+      },
+      "mermaid-tools": {
+        "startupType": "disabled"
+      },
+      "obsidian-reminder-plugin": {
+        "startupType": "instant"
+      },
+      "obsidian-smart-typography": {
+        "startupType": "long"
+      },
+      "obsidian-spaced-repetition": {
+        "startupType": "short"
+      },
+      "obsidian-style-settings": {
+        "startupType": "instant"
+      },
+      "obsidian-plugin-toc": {
+        "startupType": "disabled"
+      },
+      "tag-wrangler": {
+        "startupType": "long"
+      },
+      "obsidian-tasks-plugin": {
+        "startupType": "instant"
+      },
+      "templater-obsidian": {
+        "startupType": "long"
+      },
+      "waypoint": {
+        "startupType": "long"
+      },
+      "obsidian-emoji-toolbar": {
+        "startupType": "disabled"
+      },
+      "obsidian-full-calendar": {
+        "startupType": "instant"
+      },
+      "table-editor-obsidian": {
+        "startupType": "disabled"
+      },
+      "better-export-pdf": {
+        "startupType": "long"
+      },
+      "copy-as-html": {
+        "startupType": "instant"
+      },
+      "highlightr-plugin": {
+        "startupType": "instant"
+      },
+      "obsidian-excalidraw-plugin": {
+        "startupType": "instant"
+      },
+      "pdf-plus": {
+        "startupType": "disabled"
+      },
+      "omnisearch": {
+        "startupType": "instant"
+      },
+      "obsidian-spaced-repetition-recall": {
+        "startupType": "disabled"
+      },
+      "obsidian-view-mode-by-frontmatter": {
+        "startupType": "instant"
+      },
+      "quick-latex": {
+        "startupType": "instant"
+      }
+    }
+  }
+}
